@@ -1,0 +1,6 @@
+{
+  "name": "TypeCraft Keyboard Studio",
+  "description": "Customize an Android system keyboard with themes, fonts, glide and gesture typing, voice input, multilingual dictionaries, and export a real buildable Kotlin InputMethodService project.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
